@@ -30,3 +30,13 @@ The grid is expressed as an 81-character string (`.` = empty cell), read row by 
 - [`agente_sudoku.py`](agente_sudoku.py) — the complete agent
 - [`Agente_Sudoku.ipynb`](Agente_Sudoku.ipynb) — original notebook (Google Colab)
 - [`docs/`](docs/) — document on the agent's improvements
+
+## Tests
+
+```bash
+pip install pytest
+python -m pytest -q
+```
+
+They solve a diagonal Sudoku and check that every row, column, box and both diagonals contain 1-9,
+and that the given digits are kept.
